@@ -1,0 +1,17 @@
+[toolchain]
+anchor_version = "0.32.1"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+aura_contract = "q9sCWz6hQMCvVbVmEtt9zh8WtYQDn8xWGEkQ4h6AzHr"
+
+[registry]
+url = "https://api.apr.dev"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
